@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Tharun R | **Reg. No.:** |26007373 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |8/12/26 | **Batch / Section:** |19EE305-260DJ121 |
 
 ---
 
